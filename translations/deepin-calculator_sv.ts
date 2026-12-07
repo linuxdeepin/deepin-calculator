@@ -76,7 +76,7 @@
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation>Deepin Calculator är en lättanvänd skrivbordskalkylator med standardläge, vetenskapligt läge och programmeringsläge.</translation>
+        <translation>Kalkylatorn är en lättanvänd skrivbordskalkylator med standardläge, vetenskapligt läge och programmeringsläge.</translation>
     </message>
     <message>
         <source>Programmer</source>
