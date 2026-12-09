@@ -87,7 +87,7 @@
     <name>MemoryButton</name>
     <message>
         <source>Clear memory item</source>
-        <translation>Rensa minne</translation>
+        <translation>Rensa minnesposten</translation>
     </message>
     <message>
         <source>Clear all memory</source>
@@ -99,7 +99,7 @@
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation>Lägg till i minnet</translation>
+        <translation>Lägg till i minnesposten</translation>
     </message>
     <message>
         <source>Memory add</source>
@@ -107,7 +107,7 @@
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation>Subtrahera från minnet</translation>
+        <translation>Subtrahera från minnesposten</translation>
     </message>
     <message>
         <source>Memory subtract</source>
@@ -130,7 +130,7 @@
     </message>
     <message>
         <source>Clear memory item</source>
-        <translation>Ta bort minnesposten</translation>
+        <translation>Rensa minnesposten</translation>
     </message>
     <message>
         <source>Add to memory item</source>
@@ -178,7 +178,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Cirkulärt skift med överföringsbit</translation>
+        <translation>Cirkulär rotation genom överföringsflaggan</translation>
     </message>
 </context>
 <context>
@@ -197,7 +197,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Cirkulärt skift med överföringsbit</translation>
+        <translation>Cirkulär rotation genom överföringsflaggan</translation>
     </message>
 </context>
 <context>
@@ -220,7 +220,7 @@
     </message>
     <message>
         <source>This is a calculator application that supports basic arithmetic operations</source>
-        <translation>Det här är en kalkylatorapp som stöder de grundläggande räknesätten</translation>
+        <translation>Det här är en lättanvänd kalkylator som stöder grundläggande räknesätt</translation>
     </message>
     <message>
         <source>Scientific mode provides advanced mathematical functions and constants</source>
@@ -232,7 +232,7 @@
     </message>
     <message>
         <source>History view shows all previous calculations and their results</source>
-        <translation>Historikvyn visar alla tidigare beräkningar och deras resultat</translation>
+        <translation>Historiken visar alla tidigare beräkningar och deras resultat</translation>
     </message>
     <message>
         <source>Memory functions allow you to store and recall calculation results</source>
