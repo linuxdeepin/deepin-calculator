@@ -1,3 +1,10 @@
+deepin-calculator (6.6.1) unstable; urgency=medium
+
+  * fix: prevent data loss when input contains both 。 and .
+  * refactor(math): replace float library with MPFR/GMP
+
+ -- wangrong <wangrong@uniontech.com>  Thu, 10 Dec 2026 22:06:17 +0800
+
 deepin-calculator (6.5.41) unstable; urgency=medium
 
   * docs(calculator): add Portuguese help manual
