@@ -80,7 +80,7 @@
     </message>
     <message>
         <source>Programmer</source>
-        <translation>Programmering</translation>
+        <translation>Programmeringsläge</translation>
     </message>
 </context>
 <context>
