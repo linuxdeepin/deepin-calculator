@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS language="cs" version="2.1">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="cs">
 <context>
     <name>ExpressionBar</name>
     <message>
@@ -212,17 +214,6 @@
     <message>
         <source>Expression error</source>
         <translation>Chyba ve výrazu</translation>
-    </message>
-</context>
-<context>
-    <name>SciHistoryWidget</name>
-    <message>
-        <source>History</source>
-        <translation>Historie</translation>
-    </message>
-    <message>
-        <source>Memory</source>
-        <translation>Paměť kalkulačky</translation>
     </message>
 </context>
 <context>

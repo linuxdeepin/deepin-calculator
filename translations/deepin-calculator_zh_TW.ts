@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS language="zh_TW" version="2.1">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="zh_TW">
 <context>
     <name>ExpressionBar</name>
     <message>
@@ -212,17 +214,6 @@
     <message>
         <source>Expression error</source>
         <translation>運算式錯誤</translation>
-    </message>
-</context>
-<context>
-    <name>SciHistoryWidget</name>
-    <message>
-        <source>History</source>
-        <translation>歷史記錄</translation>
-    </message>
-    <message>
-        <source>Memory</source>
-        <translation>記憶體</translation>
     </message>
 </context>
 <context>
