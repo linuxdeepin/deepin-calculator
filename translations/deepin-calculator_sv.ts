@@ -220,7 +220,7 @@
     </message>
     <message>
         <source>This is a calculator application that supports basic arithmetic operations</source>
-        <translation>Det här är en lättanvänd kalkylator som stöder grundläggande räknesätt</translation>
+        <translation>Det här är en kalkylator som stöder grundläggande räknesätt</translation>
     </message>
     <message>
         <source>Scientific mode provides advanced mathematical functions and constants</source>
