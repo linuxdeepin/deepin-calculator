@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS language="et" version="2.1">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="et">
 <context>
     <name>ExpressionBar</name>
     <message>
@@ -47,6 +49,14 @@
         <source>Paste</source>
         <translation>Aseta</translation>
     </message>
+    <message>
+        <source>Use thousands separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use ten-thousands separator</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -68,11 +78,11 @@
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -158,19 +168,38 @@
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ProgrammerItemWidget</name>
+    <message>
+        <source>Arithmetic shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logical shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Circular shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotate through carry circular shift</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -185,17 +214,6 @@
     <message>
         <source>Expression error</source>
         <translation>Võrrandi viga</translation>
-    </message>
-</context>
-<context>
-    <name>SciHistoryWidget</name>
-    <message>
-        <source>History</source>
-        <translation>Ajalugu</translation>
-    </message>
-    <message>
-        <source>Memory</source>
-        <translation>Mälu</translation>
     </message>
 </context>
 <context>

@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS language="gl_ES" version="2.1">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="gl_ES">
 <context>
     <name>ExpressionBar</name>
     <message>
@@ -29,15 +31,15 @@
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Copy</source>
@@ -45,7 +47,15 @@
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"/>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use thousands separator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use ten-thousands separator</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -53,10 +63,6 @@
     <message>
         <source>Calculator</source>
         <translation>Calculadora</translation>
-    </message>
-    <message>
-        <source>Calculator is an easy to use desktop calculator, supporting standard and scientific modes.</source>
-        <translation>A calculadora é unha calculadora de escritorio fácil de usar, soportando modos estándar e científicos.</translation>
     </message>
     <message>
         <source>Standard</source>
@@ -67,12 +73,16 @@
         <translation>Científico</translation>
     </message>
     <message>
-        <source>History</source>
-        <translation>Historial</translation>
-    </message>
-    <message>
         <source>Mode</source>
         <translation>Modo</translation>
+    </message>
+    <message>
+        <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Programmer</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -141,6 +151,58 @@
     </message>
 </context>
 <context>
+    <name>ProExpressionBar</name>
+    <message>
+        <source>Expression error</source>
+        <translation type="unfinished">Erro na expresión</translation>
+    </message>
+</context>
+<context>
+    <name>ProListView</name>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished">Copiar</translation>
+    </message>
+</context>
+<context>
+    <name>ProgramModule</name>
+    <message>
+        <source>Rotate through carry circular shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arithmetic shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logical shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Circular shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ProgrammerItemWidget</name>
+    <message>
+        <source>Arithmetic shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logical shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Circular shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotate through carry circular shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>QObject</name>
     <message>
         <source>Calculator</source>
@@ -152,17 +214,6 @@
     <message>
         <source>Expression error</source>
         <translation>Erro na expresión</translation>
-    </message>
-</context>
-<context>
-    <name>SciHistoryWidget</name>
-    <message>
-        <source>History</source>
-        <translation>Historial</translation>
-    </message>
-    <message>
-        <source>Memory</source>
-        <translation>Memoria</translation>
     </message>
 </context>
 <context>

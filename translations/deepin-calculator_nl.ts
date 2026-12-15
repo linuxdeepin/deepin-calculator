@@ -1,4 +1,6 @@
-<?xml version="1.0" ?><!DOCTYPE TS><TS language="nl" version="2.1">
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="nl">
 <context>
     <name>ExpressionBar</name>
     <message>
@@ -212,17 +214,6 @@
     <message>
         <source>Expression error</source>
         <translation>Expressiefout</translation>
-    </message>
-</context>
-<context>
-    <name>SciHistoryWidget</name>
-    <message>
-        <source>History</source>
-        <translation>Geschiedenis</translation>
-    </message>
-    <message>
-        <source>Memory</source>
-        <translation>Geschiedenis</translation>
     </message>
 </context>
 <context>
