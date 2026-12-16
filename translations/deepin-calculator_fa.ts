@@ -5,240 +5,240 @@
     <name>ExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>خطای عبارت</translation>
     </message>
 </context>
 <context>
     <name>IconButton</name>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>پاک کردن تمام حافظه</translation>
     </message>
     <message>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>پاک کردن تاریخچه</translation>
     </message>
 </context>
 <context>
     <name>InputEdit</name>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>حذف</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>انتخاب همه</translation>
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>استفاده از جداکننده هزار</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>استفاده از جداکننده ده‌هزار</translation>
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>واگرد</translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation type="unfinished"></translation>
+        <translation>تکرار</translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>برش</translation>
     </message>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>کپی</translation>
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>چسباندن</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>ماشین حساب</translation>
     </message>
     <message>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>استاندارد</translation>
     </message>
     <message>
         <source>Scientific</source>
-        <translation type="unfinished"></translation>
+        <translation>علمی</translation>
     </message>
     <message>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>حالت</translation>
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"></translation>
+        <translation>ماشین‌حساب یک ماشین‌حساب رومیزی آسان برای استفاده است که از حالت‌های استاندارد، علمی و برنامه‌نویس پشتیبانی می‌کند.</translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>برنامه‌نویس</translation>
     </message>
 </context>
 <context>
     <name>MemoryButton</name>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>پاک کردن مورد حافظه</translation>
     </message>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>پاک کردن تمام حافظه</translation>
     </message>
     <message>
         <source>Memory recall</source>
-        <translation type="unfinished"></translation>
+        <translation>فراخوانی حافظه</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>افزودن به مورد حافظه</translation>
     </message>
     <message>
         <source>Memory add</source>
-        <translation type="unfinished"></translation>
+        <translation>افزودن به حافظه</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>کسر از مورد حافظه</translation>
     </message>
     <message>
         <source>Memory subtract</source>
-        <translation type="unfinished"></translation>
+        <translation>کسر از حافظه</translation>
     </message>
     <message>
         <source>Memory store</source>
-        <translation type="unfinished"></translation>
+        <translation>ذخیره در حافظه</translation>
     </message>
     <message>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>حافظه</translation>
     </message>
 </context>
 <context>
     <name>MemoryItemWidget</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>کپی</translation>
     </message>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>پاک کردن مورد حافظه</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>افزودن به مورد حافظه</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>کسر از مورد حافظه</translation>
     </message>
 </context>
 <context>
     <name>MemoryWidget</name>
     <message>
         <source>Nothing saved in memory</source>
-        <translation type="unfinished"></translation>
+        <translation>چیزی در حافظه ذخیره نشده است</translation>
     </message>
 </context>
 <context>
     <name>ProExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>خطای عبارت</translation>
     </message>
 </context>
 <context>
     <name>ProListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>کپی</translation>
     </message>
 </context>
 <context>
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت حسابی</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت منطقی</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت دوری</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت دوری از طریق علم</translation>
     </message>
 </context>
 <context>
     <name>ProgrammerItemWidget</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت حسابی</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت منطقی</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت دوری</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>شیفت دوری از طریق علم</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>ماشین حساب</translation>
     </message>
 </context>
 <context>
     <name>SciExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>خطای عبارت</translation>
     </message>
 </context>
 <context>
     <name>SimpleListDelegate</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>خطای عبارت</translation>
     </message>
 </context>
 <context>
     <name>SimpleListModel</name>
     <message>
         <source>No history</source>
-        <translation type="unfinished"></translation>
+        <translation>تاریخچه‌ای وجود ندارد</translation>
     </message>
 </context>
 <context>
     <name>SimpleListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>کپی</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>حذف</translation>
     </message>
 </context>
 </TS>

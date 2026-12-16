@@ -5,240 +5,240 @@
     <name>ExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Үйлдэл нөхөр</translation>
     </message>
 </context>
 <context>
     <name>IconButton</name>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсан саналаа авах</translation>
     </message>
     <message>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>Бүх түүхийг устгах</translation>
     </message>
 </context>
 <context>
     <name>InputEdit</name>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Устгах</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>Бүгд сонгох</translation>
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Хувьсагч хоёртын тусгаарлалт</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Хувьсагч тавантын тусгаарлалт</translation>
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>Буцаах</translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation type="unfinished"></translation>
+        <translation>Давтах</translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>Хөрвүүлэх</translation>
     </message>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Хуваалцах</translation>
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Нэмэх</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Тооцоолуур</translation>
     </message>
     <message>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>Хөтөлбөр</translation>
     </message>
     <message>
         <source>Scientific</source>
-        <translation type="unfinished"></translation>
+        <translation>Хөндрөлтөй</translation>
     </message>
     <message>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Мод</translation>
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Хүснэгч нь хөтөлбөртэй, хөндрөлтөй ба програм хөтөлбөртэй модыг дэмждэг хялбар ашиглах боломжтой дэсктоп хүснэгч юм.</translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>Програмчлал</translation>
     </message>
 </context>
 <context>
     <name>MemoryButton</name>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсанд нэмэх</translation>
     </message>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсан саналаа авах</translation>
     </message>
     <message>
         <source>Memory recall</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсанд нэмэх</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсаныг хасах</translation>
     </message>
     <message>
         <source>Memory add</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсаныг хасах</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсаныг хасах</translation>
     </message>
     <message>
         <source>Memory subtract</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсан нэмэх</translation>
     </message>
     <message>
         <source>Memory store</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсан</translation>
     </message>
     <message>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Хуваах</translation>
     </message>
 </context>
 <context>
     <name>MemoryItemWidget</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Хуваалцах</translation>
     </message>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсанд нэмэх</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсаныг хасах</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Хадгалах агуулсаныг хасах</translation>
     </message>
 </context>
 <context>
     <name>MemoryWidget</name>
     <message>
         <source>Nothing saved in memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Мэдээ бүтээгдсэн байхгүй</translation>
     </message>
 </context>
 <context>
     <name>ProExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Үйлдэл нөхөр</translation>
     </message>
 </context>
 <context>
     <name>ProListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Хуваалцах</translation>
     </message>
 </context>
 <context>
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Арифметик сүлжээ</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Логик сүлжээ</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Цикл сүлжээ</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Хөдөлгэх сүлжээ</translation>
     </message>
 </context>
 <context>
     <name>ProgrammerItemWidget</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Арифметик сүлжээ</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Логик сүлжээ</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Цикл сүлжээ</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Хөдөлгэх сүлжээ</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Тооцоолуур</translation>
     </message>
 </context>
 <context>
     <name>SciExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Үйлдэл нөхөр</translation>
     </message>
 </context>
 <context>
     <name>SimpleListDelegate</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Үйлдэл нөхөр</translation>
     </message>
 </context>
 <context>
     <name>SimpleListModel</name>
     <message>
         <source>No history</source>
-        <translation type="unfinished"></translation>
+        <translation>Түүх байхгүй</translation>
     </message>
 </context>
 <context>
     <name>SimpleListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Хуваалцах</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Устгах</translation>
     </message>
 </context>
 </TS>

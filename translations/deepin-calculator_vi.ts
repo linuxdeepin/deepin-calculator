@@ -5,7 +5,7 @@
     <name>ExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation>Lỗi ngoại lệ</translation>
+        <translation>Lỗi biểu thức</translation>
     </message>
 </context>
 <context>
@@ -51,11 +51,11 @@
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng dấu phân cách nghìn</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng dấu phân cách chục nghìn</translation>
     </message>
 </context>
 <context>
@@ -78,11 +78,11 @@
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Máy tính là ứng dụng máy tính để bàn dễ sử dụng, hỗ trợ các chế độ tiêu chuẩn, khoa học và lập trình viên.</translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>Lập trình viên</translation>
     </message>
 </context>
 <context>
@@ -97,7 +97,7 @@
     </message>
     <message>
         <source>Memory recall</source>
-        <translation>Kiểm tra lại bộ nhớ</translation>
+        <translation>Gọi lại bộ nhớ</translation>
     </message>
     <message>
         <source>Add to memory item</source>
@@ -117,7 +117,7 @@
     </message>
     <message>
         <source>Memory store</source>
-        <translation>Cửa hàng bộ nhớ</translation>
+        <translation>Lưu vào bộ nhớ</translation>
     </message>
     <message>
         <source>Memory</source>
@@ -154,7 +154,7 @@
     <name>ProExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation>Lỗi ngoại lệ</translation>
+        <translation>Lỗi biểu thức</translation>
     </message>
 </context>
 <context>
@@ -168,38 +168,38 @@
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Đi chuyển số học</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Dịch logic</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Đi chuyển vòng</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Dịch vòng qua cờ nhớ</translation>
     </message>
 </context>
 <context>
     <name>ProgrammerItemWidget</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Đi chuyển số học</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Dịch logic</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Đi chuyển vòng</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Dịch vòng qua cờ nhớ</translation>
     </message>
 </context>
 <context>
@@ -213,14 +213,14 @@
     <name>SciExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation>Lỗi ngoại lệ</translation>
+        <translation>Lỗi biểu thức</translation>
     </message>
 </context>
 <context>
     <name>SimpleListDelegate</name>
     <message>
         <source>Expression error</source>
-        <translation>Lỗi ngoại lệ</translation>
+        <translation>Lỗi biểu thức</translation>
     </message>
 </context>
 <context>

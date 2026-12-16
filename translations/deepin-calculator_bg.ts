@@ -5,240 +5,240 @@
     <name>ExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка в израза</translation>
     </message>
 </context>
 <context>
     <name>IconButton</name>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Изчистване на цялата памет</translation>
     </message>
     <message>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>Изчистване на историята</translation>
     </message>
 </context>
 <context>
     <name>InputEdit</name>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Изтриване</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>Избор на всичко</translation>
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Използване на разделител за хиляди</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Използване на разделител за десетки хиляди</translation>
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>Поправи</translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation type="unfinished"></translation>
+        <translation>Повторение</translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>Отрязване</translation>
     </message>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Копиране</translation>
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Поставяне</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Калкулатор</translation>
     </message>
     <message>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>Стандартно</translation>
     </message>
     <message>
         <source>Scientific</source>
-        <translation type="unfinished"></translation>
+        <translation>Научен</translation>
     </message>
     <message>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Режим</translation>
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Калкулаторът е лесен за използване настолен калкулатор, поддържащ стандартен, научен и програмистки режим.</translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>Програмистки</translation>
     </message>
 </context>
 <context>
     <name>MemoryButton</name>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Изчистване на елемента от паметта</translation>
     </message>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Изчистване на цялата памет</translation>
     </message>
     <message>
         <source>Memory recall</source>
-        <translation type="unfinished"></translation>
+        <translation>Извикване от паметта</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавяне към елемента от паметта</translation>
     </message>
     <message>
         <source>Memory add</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавяне към паметта</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Изваждане от елемента от паметта</translation>
     </message>
     <message>
         <source>Memory subtract</source>
-        <translation type="unfinished"></translation>
+        <translation>Изваждане от паметта</translation>
     </message>
     <message>
         <source>Memory store</source>
-        <translation type="unfinished"></translation>
+        <translation>Запис в паметта</translation>
     </message>
     <message>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Памет</translation>
     </message>
 </context>
 <context>
     <name>MemoryItemWidget</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Копиране</translation>
     </message>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Изчистване на елемента от паметта</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавяне към елемента от паметта</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>Изваждане от елемента от паметта</translation>
     </message>
 </context>
 <context>
     <name>MemoryWidget</name>
     <message>
         <source>Nothing saved in memory</source>
-        <translation type="unfinished"></translation>
+        <translation>В паметта няма записани данни</translation>
     </message>
 </context>
 <context>
     <name>ProExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка в израза</translation>
     </message>
 </context>
 <context>
     <name>ProListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Копиране</translation>
     </message>
 </context>
 <context>
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Аритметично изместване</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Логическо изместване</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Циклично изместване</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Циклично изместване през пренос</translation>
     </message>
 </context>
 <context>
     <name>ProgrammerItemWidget</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Аритметично изместване</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Логическо изместване</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Циклично изместване</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Циклично изместване през пренос</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>Калкулатор</translation>
     </message>
 </context>
 <context>
     <name>SciExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка в израза</translation>
     </message>
 </context>
 <context>
     <name>SimpleListDelegate</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка в израза</translation>
     </message>
 </context>
 <context>
     <name>SimpleListModel</name>
     <message>
         <source>No history</source>
-        <translation type="unfinished"></translation>
+        <translation>Няма история</translation>
     </message>
 </context>
 <context>
     <name>SimpleListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Копиране</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Изтриване</translation>
     </message>
 </context>
 </TS>
