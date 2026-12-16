@@ -5,240 +5,240 @@
     <name>ExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>ข้อผิดพลาดของนิพจน์</translation>
     </message>
 </context>
 <context>
     <name>IconButton</name>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>เรียกคืนจากหน่วยความจำ</translation>
     </message>
     <message>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>ล้างประวัติ</translation>
     </message>
 </context>
 <context>
     <name>InputEdit</name>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>ลบ</translation>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>เลือกทั้งหมด</translation>
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>ใช้เครื่องหมายคั่นพัน</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>ใช้เครื่องหมายคั่นหมื่น</translation>
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>ยกเลิก</translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation type="unfinished"></translation>
+        <translation>ทำซ้ำ</translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>ตัด</translation>
     </message>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>วาง</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>เครื่องคิดเลข</translation>
     </message>
     <message>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>มาตรฐาน</translation>
     </message>
     <message>
         <source>Scientific</source>
-        <translation type="unfinished"></translation>
+        <translation>วิทยาศาสตร์</translation>
     </message>
     <message>
         <source>Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>โหมด</translation>
     </message>
     <message>
         <source>Calculator is an easy to use desktop calculator, supporting standard, scientific and programmer modes.</source>
-        <translation type="unfinished"></translation>
+        <translation>เครื่องคิดเลขคือเครื่องคิดเลขสำหรับคอมพิวเตอร์ที่ใช้งานง่าย รองรับโหมดมาตรฐาน วิทยาศาสตร์ และโปรแกรมเมอร์</translation>
     </message>
     <message>
         <source>Programmer</source>
-        <translation type="unfinished"></translation>
+        <translation>โปรแกรมเมอร์</translation>
     </message>
 </context>
 <context>
     <name>MemoryButton</name>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มลงในหน่วยความจำ</translation>
     </message>
     <message>
         <source>Clear all memory</source>
-        <translation type="unfinished"></translation>
+        <translation>เรียกคืนจากหน่วยความจำ</translation>
     </message>
     <message>
         <source>Memory recall</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มลงในหน่วยความจำ</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มหน่วยความจำ</translation>
     </message>
     <message>
         <source>Memory add</source>
-        <translation type="unfinished"></translation>
+        <translation>ลบออกจากหน่วยความจำ</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>ลบออกจากไอเทมความจำ</translation>
     </message>
     <message>
         <source>Memory subtract</source>
-        <translation type="unfinished"></translation>
+        <translation>บันทึกหน่วยความจำ</translation>
     </message>
     <message>
         <source>Memory store</source>
-        <translation type="unfinished"></translation>
+        <translation>หน่วยความจำ</translation>
     </message>
     <message>
         <source>Memory</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
 </context>
 <context>
     <name>MemoryItemWidget</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
     <message>
         <source>Clear memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มลงในหน่วยความจำ</translation>
     </message>
     <message>
         <source>Add to memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>เพิ่มหน่วยความจำ</translation>
     </message>
     <message>
         <source>Subtract from memory item</source>
-        <translation type="unfinished"></translation>
+        <translation>ลบออกจากไอเทมความจำ</translation>
     </message>
 </context>
 <context>
     <name>MemoryWidget</name>
     <message>
         <source>Nothing saved in memory</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่มีอะไรถูกบันทึกในความจำ</translation>
     </message>
 </context>
 <context>
     <name>ProExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>ข้อผิดพลาดของนิพจน์</translation>
     </message>
 </context>
 <context>
     <name>ProListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
 </context>
 <context>
     <name>ProgramModule</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนทางคณิตศาสตร์</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนทางตรรกะ</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนแบบวงกลม</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การหมุนผ่านค่าต้นทุนแบบวงกลม</translation>
     </message>
 </context>
 <context>
     <name>ProgrammerItemWidget</name>
     <message>
         <source>Arithmetic shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนทางคณิตศาสตร์</translation>
     </message>
     <message>
         <source>Logical shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนทางตรรกะ</translation>
     </message>
     <message>
         <source>Circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การเลื่อนแบบวงกลม</translation>
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>การหมุนผ่านค่าต้นทุนแบบวงกลม</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
         <source>Calculator</source>
-        <translation type="unfinished"></translation>
+        <translation>เครื่องคิดเลข</translation>
     </message>
 </context>
 <context>
     <name>SciExpressionBar</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>ข้อผิดพลาดของนิพจน์</translation>
     </message>
 </context>
 <context>
     <name>SimpleListDelegate</name>
     <message>
         <source>Expression error</source>
-        <translation type="unfinished"></translation>
+        <translation>ข้อผิดพลาดของนิพจน์</translation>
     </message>
 </context>
 <context>
     <name>SimpleListModel</name>
     <message>
         <source>No history</source>
-        <translation type="unfinished"></translation>
+        <translation>ไม่มีประวัติ</translation>
     </message>
 </context>
 <context>
     <name>SimpleListView</name>
     <message>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>คัดลอก</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>ลบ</translation>
     </message>
 </context>
 </TS>

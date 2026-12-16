@@ -180,7 +180,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Drehen durch Übertrags-Rundverschiebung</translation>
     </message>
 </context>
 <context>
@@ -199,7 +199,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Drehen durch Übertrags-Rundverschiebung</translation>
     </message>
 </context>
 <context>

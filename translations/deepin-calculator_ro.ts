@@ -31,11 +31,11 @@
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizare separator de mii</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizare separator de zece mii</translation>
     </message>
     <message>
         <source>Undo</source>

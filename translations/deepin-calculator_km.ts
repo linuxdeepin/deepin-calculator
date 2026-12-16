@@ -31,11 +31,11 @@
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រើសញ្ញាបំបែកពាន់</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រើសញ្ញាបំបែកម៉ឺន</translation>
     </message>
     <message>
         <source>Undo</source>

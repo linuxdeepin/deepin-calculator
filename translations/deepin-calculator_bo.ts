@@ -31,11 +31,11 @@
     </message>
     <message>
         <source>Use thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>སྟོང་ཕྲག་གི་ཁྱད་བཅད་བེད་སྤྱོད་བྱེད་པ།</translation>
     </message>
     <message>
         <source>Use ten-thousands separator</source>
-        <translation type="unfinished"></translation>
+        <translation>ཁྲི་ཕྲག་གི་ཁྱད་བཅད་བེད་སྤྱོད་བྱེད་པ།</translation>
     </message>
     <message>
         <source>Undo</source>
