@@ -197,7 +197,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Rotera genom överföringsflaggan</translation>
+        <translation>Rotation genom överföringsflaggan</translation>
     </message>
 </context>
 <context>
