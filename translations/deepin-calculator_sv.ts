@@ -178,7 +178,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Rotera genom överföringsflaggan</translation>
+        <translation>Rotera genom carry-flaggan</translation>
     </message>
 </context>
 <context>
@@ -197,7 +197,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Rotation genom överföringsflaggan</translation>
+        <translation>Rotera genom överföringsflaggan</translation>
     </message>
 </context>
 <context>
