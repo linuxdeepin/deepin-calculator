@@ -68,7 +68,7 @@
     </message>
     <message>
         <source>Scientific</source>
-        <translation>Vetenskaplig</translation>
+        <translation>Vetenskapligt läge</translation>
     </message>
     <message>
         <source>Mode</source>
@@ -208,7 +208,7 @@
     </message>
     <message>
         <source>Getting theme type settings</source>
-        <translation>Hämtar inställningar för temakategorin</translation>
+        <translation>Hämtar inställningar för tematypen</translation>
     </message>
     <message>
         <source>Current theme type:</source>
