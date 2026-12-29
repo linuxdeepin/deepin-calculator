@@ -197,7 +197,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Rotera genom överföringsflaggan</translation>
+        <translation>Rotation genom överföringsflaggan</translation>
     </message>
 </context>
 <context>
@@ -212,7 +212,7 @@
     </message>
     <message>
         <source>Current theme type:</source>
-        <translation>Aktuell temakategori:</translation>
+        <translation>Aktuell tematyp:</translation>
     </message>
     <message>
         <source>Testing translations with longer sentences</source>
@@ -228,7 +228,7 @@
     </message>
     <message>
         <source>Programmer mode offers binary, octal, decimal and hexadecimal calculations</source>
-        <translation>Programmeringsläget stöder beräkningar med binära, oktala, decimala och hexadecimala tal</translation>
+        <translation>I programmeringsläget kan du räkna med binära, oktala, decimala och hexadecimala tal</translation>
     </message>
     <message>
         <source>History view shows all previous calculations and their results</source>
