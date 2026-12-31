@@ -68,7 +68,7 @@
     </message>
     <message>
         <source>Scientific</source>
-        <translation>Vetenskaplig</translation>
+        <translation>Vetenskapligt läge</translation>
     </message>
     <message>
         <source>Mode</source>
@@ -178,7 +178,7 @@
     </message>
     <message>
         <source>Rotate through carry circular shift</source>
-        <translation>Rotera genom överföringsflaggan</translation>
+        <translation>Rotera genom carry-flaggan</translation>
     </message>
 </context>
 <context>
@@ -208,11 +208,11 @@
     </message>
     <message>
         <source>Getting theme type settings</source>
-        <translation>Hämtar inställningar för temakategorin</translation>
+        <translation>Hämtar inställningar för tematypen</translation>
     </message>
     <message>
         <source>Current theme type:</source>
-        <translation>Aktuell temakategori:</translation>
+        <translation>Aktuell tematyp:</translation>
     </message>
     <message>
         <source>Testing translations with longer sentences</source>
@@ -220,7 +220,7 @@
     </message>
     <message>
         <source>This is a calculator application that supports basic arithmetic operations</source>
-        <translation>Det här är en kalkylator som stöder grundläggande räknesätt</translation>
+        <translation>Det här är en kalkylator som stöder grundläggande räkneoperationer</translation>
     </message>
     <message>
         <source>Scientific mode provides advanced mathematical functions and constants</source>
@@ -228,7 +228,7 @@
     </message>
     <message>
         <source>Programmer mode offers binary, octal, decimal and hexadecimal calculations</source>
-        <translation>Programmeringsläget stöder beräkningar med binära, oktala, decimala och hexadecimala tal</translation>
+        <translation>I programmeringsläget kan du räkna med binära, oktala, decimala och hexadecimala tal</translation>
     </message>
     <message>
         <source>History view shows all previous calculations and their results</source>
